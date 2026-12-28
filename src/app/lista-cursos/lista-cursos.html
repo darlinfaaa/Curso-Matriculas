@@ -1,0 +1,14 @@
+<main> <!-- Contenido principal de la página. -->
+  <header> <!-- Encabezado. -->
+    <h1>Cursos disponibles</h1> <!-- Título de la página. -->
+    <p>Elige un curso y reserva tu cupo.</p> <!-- Indicación para el usuario. -->
+  </header>
+
+  <div class="lista"> <!-- Contenedor de todas las tarjetas. -->
+    <!-- Recorremos el arreglo y el id sirve para identificar cada curso. -->
+    @for (curso of cursos; track curso.id) {
+      <!-- Creamos una tarjeta y le pasamos el curso. -->
+      <app-tarjeta-curso [curso]="curso" />
+    }
+  </div>
+</main>

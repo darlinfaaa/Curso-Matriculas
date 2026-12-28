@@ -1,0 +1,77 @@
+:host { /* La etiqueta del componente. */
+  display: grid; /* Hace que la tarjeta llene el espacio. */
+  background: #ffffff; /* Fondo blanco. */
+}
+
+article { /* Organizamos la tarjeta. */
+  display: flex; /* Usamos flexbox. */
+  flex-direction: column; /* Elementos de arriba hacia abajo. */
+  padding: 28px; /* Espacio interior. */
+}
+
+.icono { /* Damos estilo al ícono. */
+  font-size: 24px; /* Tamaño pequeño. */
+  margin-bottom: 20px; /* Espacio debajo. */
+}
+
+h2 { /* Nombre del curso. */
+  font-size: 20px; /* Tamaño del texto. */
+  font-weight: 700; /* Letra gruesa. */
+  margin: 0 0 4px; /* Espacio debajo. */
+}
+
+.docente { /* Nombre del docente. */
+  color: #667085; /* Gris suave. */
+  margin: 0; /* Sin margen. */
+}
+
+.cupos { /* Zona de los cupos. */
+  display: flex; /* En una sola fila. */
+  align-items: baseline; /* Alineamos los textos por abajo. */
+  gap: 8px; /* Espacio entre número y texto. */
+  height: 72px; /* Altura fija para que no salte. */
+  margin: 24px 0 20px; /* Separación. */
+}
+
+.numero { /* El número de cupos es el protagonista. */
+  font-size: 64px; /* Muy grande. */
+  font-weight: 800; /* Muy grueso. */
+  color: #2b44ff; /* Azul intenso. */
+  font-variant-numeric: tabular-nums; /* Los números ocupan lo mismo. */
+}
+
+.lleno { /* Curso sin cupos. */
+  background: #f6f7f9; /* Fondo gris claro. */
+}
+
+.lleno strong { /* Aviso Sin cupos. */
+  font-size: 28px; /* Grande. */
+  color: #b42318; /* Rojo. */
+}
+
+button { /* Damos estilo al botón. */
+  font: inherit; /* Misma letra de la página. */
+  font-weight: 500; /* Un poco gruesa. */
+  padding: 12px; /* Espacio interior. */
+  border: 1px solid #14171f; /* Borde oscuro. */
+  background: transparent; /* Sin relleno. */
+  color: #14171f; /* Texto oscuro. */
+  cursor: pointer; /* Cursor de mano. */
+  transition: background 0.2s, color 0.2s; /* Cambio suave. */
+}
+
+button:hover:not(:disabled) { /* Al pasar el mouse. */
+  background: #14171f; /* Se rellena. */
+  color: #ffffff; /* Texto blanco. */
+}
+
+button:focus-visible { /* Al usar el teclado. */
+  outline: 3px solid #2b44ff; /* Marcamos el botón. */
+  outline-offset: 2px; /* Separamos la marca. */
+}
+
+button:disabled { /* Botón desactivado. */
+  border-color: #d0d5dd; /* Borde gris. */
+  color: #98a2b3; /* Texto gris. */
+  cursor: not-allowed; /* Cursor de no permitido. */
+}

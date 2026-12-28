@@ -1,0 +1,27 @@
+main { /* Centramos el contenido. */
+  max-width: 960px; /* Limitamos el ancho. */
+  margin: 0 auto; /* Centramos en la pantalla. */
+  padding: 64px 24px; /* Dejamos bastante aire. */
+}
+
+h1 { /* Título grande, es lo primero que se ve. */
+  font-size: clamp(40px, 8vw, 72px); /* Se ajusta a la pantalla. */
+  font-weight: 800; /* Letra muy gruesa. */
+  letter-spacing: -0.04em; /* Juntamos las letras. */
+  line-height: 1; /* Altura de línea ajustada. */
+  margin: 0 0 12px; /* Espacio debajo. */
+}
+
+header p { /* Texto bajo el título. */
+  color: #667085; /* Gris suave. */
+  font-size: 18px; /* Tamaño del texto. */
+  margin: 0 0 48px; /* Separamos de las tarjetas. */
+}
+
+.lista { /* Organizamos las tarjetas. */
+  display: grid; /* Usamos una cuadrícula. */
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); /* Las columnas se ajustan solas. */
+  gap: 1px; /* La separación forma líneas finas. */
+  background: #e4e7ec; /* Color de las líneas. */
+  border: 1px solid #e4e7ec; /* Borde exterior. */
+}
